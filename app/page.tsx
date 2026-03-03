@@ -74,13 +74,13 @@ export default function Home() {
 
             {/* right info block */}
             <div className="md:col-span-7 relative">
-              <div className="flex flex-wrap gap-2 mb-5">
+              {/* <div className="flex flex-wrap gap-2 mb-5">
                 <Tag></Tag>
                 <Tag></Tag>
                 <Tag></Tag>
                 <Tag></Tag>
                 <Tag></Tag>
-              </div>
+              </div> */}
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
